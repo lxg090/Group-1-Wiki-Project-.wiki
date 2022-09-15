@@ -1,0 +1,1 @@
+We have explored several accounts when significant areas that held knowledge were destroyed by human intervention, the contents forever lost to time. 
