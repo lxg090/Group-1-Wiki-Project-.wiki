@@ -8,3 +8,9 @@ All in all the expansion of empires throughout time shows how a lot of cultures,
 
 
 It wasn't until after a century that the city of Corinth began its road to recovery. While there is archaeological evidence of some minimal habitation in the years afterwards, it was only when Julius Caesar re-established the city as Colonia Laus Iulia Corinthiensis in 44 BC that it began to thrive again. During Julius Cesar reign Corinth was able to start rebuilding. Ironically though his success here is overshadowed by the destruction he is blamed for in Alexandria, Egypt. The Burning of the library is furthered explained on the [next page](https://github.com/lxg090/Group-1-Wiki-Project-/wiki/Egypt---Burning-of-The-library-of-Alexandria) and it shows their own loss of history and texts. 
+
+
+# Work Cited
+
+9, O. (2022, June 4). The battle of corinth and the rise of Roman domination over Greece in 146 BCE. Brewminate. Retrieved September 15, 2022, from https://brewminate.com/the-battle-of-corinth-and-the-rise-of-roman-domination-over-greece-in-146-bce/ 
+Battle of corinth (146 BC). Military Wiki. (n.d.). Retrieved September 15, 2022, from https://military-history.fandom.com/wiki/Battle_of_Corinth_(146_BC)
