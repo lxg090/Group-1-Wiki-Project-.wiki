@@ -15,3 +15,9 @@ After many political battles in the city of Alexandria, there was one last one t
 
 The Great Library of Alexandria held a lot of knowledge that could have been of great use for many scholars and researchers at the time. Many believe that this was one of the biggest losses of knowledge in history and it could be possible. Yet scholars seemed to persevere even through these obstacles. 
 
+***
+**Citation**
+
+Chesser, P. (n.d.). The burning of the library of alexandria. eHISTORY. Retrieved September 16, 2022, from https://ehistory.osu.edu/articles/burning-library-alexandria
+
+Haughton, B. (2022, September 15). What happened to the Great Library at alexandria? World History Encyclopedia. Retrieved September 16, 2022, from https://www.worldhistory.org/article/207/what-happened-to-the-great-library-at-alexandria/ 
