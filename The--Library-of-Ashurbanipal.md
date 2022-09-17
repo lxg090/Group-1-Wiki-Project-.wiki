@@ -6,3 +6,11 @@ Once the king passed, the Assyrian Empire became unstable giving his enemies the
 ![download](https://user-images.githubusercontent.com/113356020/189736042-f9617faa-2cd8-45db-8a47-c0b0b281930a.jpg)
  
 The Library of Ashurbanipal was thought to have been completely lost until an archeologist named Austin Henry Layard discovered the first few tablets in 1850. It would be two more years until he found more tablets and took them to historians to reveal what he had found. However, on the next page is an event that truly sparked worldwide curiosity, known as The burning of The Books in China. 
+
+## Work Cited 
+- Kenis, D. (2018, August 7). The future of Open Data, in the story of an ancient Library. LiveStories: Civic Analytics Platform. Retrieved September 15, 2022, from https://www.livestories.com/blog/the-future-of-open-data-in-the-story-of-an-ancient-library.
+- Dhwty. (2019, April 9). Ashurbanipal: The oldest surviving Royal Library in the world with over 30,000 clay tablets. Ancient Origins. Retrieved September 15, 2022, from https://www.ancient-origins.net/ancient-places-asia/ashurbanipal-oldest-surviving-royal-library-world-over-30000-clay-tablets-007127.
+- Joe, J. (2022, April 7). Royal Library of Ashurbanipal: The Long Lost House of Ancient Wisdom. Timeless Myths. Retrieved September 15, 2022, from https://www.timelessmyths.com/history/royal-library-of-ashurbanipal/.
+- Cowie , A. (2020, August 10). August 10 612 BC: Nineveh, the Largest City in the Word, Fell. August 10 612 BC: Nineveh, the largest city in the world, fell. Ishtar Broadcasting Corporation. Retrieved September 15, 2022, from https://www.ishtartv.com/en/viewarticle,38768.html.
+- Hunter, M. (2016, July 2). Nineveh destroyed. Bible Timeline. Retrieved September 15, 2022, from https://amazingbibletimeline.com/blog/nineveh-destroyed/.
+- Taylor , J. (2018, October 25). A library fit for a king. British Museum Blog - Explore stories from the Museum. Retrieved September 15, 2022, from https://blog.britishmuseum.org/a-library-fit-for-a-king/.
